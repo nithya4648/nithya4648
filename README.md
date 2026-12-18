@@ -6,8 +6,8 @@
 
 🖥️ **SOFTWARE DEVELOPER** &nbsp; · &nbsp; 🎓 **MCA**
 
-[![GitHub](https://img.shields.io/badge/GITHUB-080B12?style=for-the-badge&logo=github&logoColor=60A5FA)](https://github.com/nithya4648)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-080B12?style=for-the-badge&logo=linkedin&logoColor=60A5FA)](https://www.linkedin.com/in/nithyadharshini/)
+[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LINKEDIN-30343B?logo=linkedin-white&logoColor=60A5FA&style=for-the-badge)](https://www.linkedin.com/in/nithyadharshini/)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-30343B?style=for-the-badge&logo=googlechrome&logoColor=60A5FA)](#)
 
 ![Visitors](https://komarev.com/ghpvc/?username=nithya4648&style=flat-square&color=174EA6&label=PROFILE+VIEWS)
 
@@ -37,9 +37,10 @@
 
 ### 📡 ESTABLISH CONNECTION
 
-[![GitHub](https://img.shields.io/badge/GitHub-080B12?style=for-the-badge&logo=github&logoColor=60A5FA)](https://github.com/nithya4648)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-080B12?style=for-the-badge&logo=linkedin&logoColor=60A5FA)](https://www.linkedin.com/in/nithyadharshini/)
+[![GitHub](https://img.shields.io/badge/GITHUB-30343B?style=for-the-badge&logo=github&logoColor=60A5FA)](https://github.com/nithya4648)
+[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LINKEDIN-30343B?logo=linkedin-white&logoColor=60A5FA&style=for-the-badge)](https://www.linkedin.com/in/nithyadharshini/)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-30343B?style=for-the-badge&logo=googlechrome&logoColor=60A5FA)](#)
+[![Email](https://img.shields.io/badge/EMAIL-30343B?style=for-the-badge&logo=gmail&logoColor=60A5FA)](mailto:nithya4648@gmail.com)
 
 ---
 
