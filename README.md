@@ -6,7 +6,7 @@
 
 ### Software Developer | Artist
 
-*MCA Student • Full-Stack & Backend Engineer in the making*
+*MCA Student • Full-Stack & Backend Engineer*
 
 </div>
 
@@ -35,13 +35,6 @@
 [![VS Code](https://skillicons.dev/icons?i=vscode)](https://code.visualstudio.com/)
 [![PostgreSQL](https://skillicons.dev/icons?i=postgres)](https://www.postgresql.org/)
 [![MongoDB](https://skillicons.dev/icons?i=mongodb)](https://www.mongodb.com/)
-
----
-
-## Featured projects
-
-- [**DevFlow**](https://dev-flow-zeta-ashy.vercel.app) – MERN stack portfolio project
-- [**Scornith**](#) – Art portfolio site
 
 ---
 
